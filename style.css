@@ -14,12 +14,16 @@ body{
     flex-direction: column;
     background-color: rgb(34,41,54);
     padding-bottom:40px;
+    align-items: center;
 }
 
 .hTop {
     display:flex;
+    padding-top:16px; 
+    padding-bottom:80px;
     justify-content: space-between;
-     padding-top:16px; 
+    width: 800px; 
+
 }
 
 .hTop div{
@@ -44,7 +48,13 @@ body{
 
 .hBottom {
     display: flex;
+    
     justify-content: space-between;
+    width: 800px; 
+}
+
+.hText{
+    max-width: 400px;
 }
 
 .hText h1, .hText .hButton {
@@ -75,6 +85,7 @@ body{
     flex-direction:column;
     align-items: center;
     padding-bottom:80px;
+
 }
 
 .iTitle {
@@ -82,11 +93,14 @@ body{
     color:#1F2937;
     font-weight:900;
     padding:40px;
+    
 }
 
 .iBottom{
     display: flex;
     gap:24px;
+    justify-content: space-between;
+    width: 800px; 
 
 }
 
@@ -108,35 +122,41 @@ body{
     border-radius: 10px;
 }
 
-
-
 .quote {
     display: flex;
     flex-direction:column;
     background-color: #E5E7EB;
     padding: 80px 0;
+    align-items: center;
 }
 
 .qText {
-    font-size:30px;
+    font-size:36px;
     color:#1F2937;
     font-weight:300;
+    max-width: 800px;
 }
 
+.qContainer{
+    display: flex;
+    flex-direction: column;
+}
+
+
 .from {
-    align-self:flex-end;
+    align-self: flex-end;
     font-size:18px;
     color:black;
     font-weight:900;
 }
 
 .sign_up {
-    flex:1 1 auto;
     display:flex;
     justify-content: center;
     align-items: center;
     background-color: rgd(93,130,238);
     padding:40px 0;
+    align-self: center;
 }
 
 .container {
@@ -145,6 +165,7 @@ body{
     padding:40px 80px;
     border-radius: 10px;
     gap:100px;
+    
 }
 
 .sButton{
